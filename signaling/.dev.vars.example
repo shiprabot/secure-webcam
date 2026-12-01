@@ -1,0 +1,2 @@
+# Copy to .dev.vars for `wrangler dev` (plain ws:// on localhost)
+ALLOW_INSECURE=1

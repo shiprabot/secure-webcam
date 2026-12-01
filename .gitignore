@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+.dev.vars
+__pycache__/
+*.pyc
+build/
+dist/
+.gradle/
+local.properties
+*.jks
+*.keystore
+.idea/

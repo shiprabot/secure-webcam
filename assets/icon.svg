@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>SecureCam</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111B33"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </linearGradient>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="101.82" y1="410.18" x2="408.46" y2="103.54">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="114" fill="url(#bg)"/>
+  <circle cx="213.33" cy="298.67" r="96.71" fill="none" stroke="url(#g)" stroke-width="26.17"/>
+  <circle cx="213.33" cy="298.67" r="58.03" fill="url(#g)"/>
+  <circle cx="213.33" cy="298.67" r="26.17" fill="#0B1222"/>
+  <circle cx="179.19" cy="264.54" r="10.24" fill="#FFFFFF" fill-opacity="0.9"/>
+  <path d="M352.77,258.69A145.07,145.07 0 0 0 253.31,159.23" fill="none" stroke="url(#g)" stroke-width="23.89" stroke-linecap="round"/>
+  <path d="M396.52,246.14A190.58,190.58 0 0 0 265.86,115.48" fill="none" stroke="url(#g)" stroke-width="23.89" stroke-linecap="round"/>
+</svg>
