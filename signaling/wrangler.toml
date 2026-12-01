@@ -1,0 +1,25 @@
+name = "securecam-signaling"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+# Keep variables/secrets set in the Cloudflare dashboard across deploys.
+keep_vars = true
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+# SQLite-backed Durable Objects are available on the free plan.
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+[vars]
+STUN_URLS = "stun:stun.cloudflare.com:3478,stun:stun.l.google.com:19302"
+
+# Optional TURN (set as SECRETS, never commit them):
+#   wrangler secret put TURN_URLS          # e.g. turn:global.relay.metered.ca:80,turns:global.relay.metered.ca:443?transport=tcp
+#   wrangler secret put TURN_USERNAME
+#   wrangler secret put TURN_CREDENTIAL
+# or Cloudflare Calls TURN (short-lived credentials are minted per session):
+#   wrangler secret put CF_TURN_KEY_ID
+#   wrangler secret put CF_TURN_API_TOKEN
